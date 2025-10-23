@@ -1,0 +1,4 @@
+body { font-family: Arial; padding: 20px; }
+header input, header button { padding: 10px; margin: 5px; }
+#searchResults img { width: 200px; margin: 10px; border-radius: 8px; }
+#searchResults { display: flex; flex-wrap: wrap; }
